@@ -1,0 +1,6 @@
+{
+  "name": "Escola de Música YTSEJAM",
+  "description": "Escola de Música YTSEJAM no Sítio Cercado, Curitiba/PR. Aulas de guitarra, baixo, violão, bateria, piano, canto, cordas clássicas, prática de bandas e recitais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
